@@ -1,1 +1,3 @@
-Jimba - это социальная сеть, которая позволяет создать профиль и страницу профиля, публиковать заметки в своей ленте, а также выгладывать фотографии и всегда быть на связи с друзьям!
+## Jimba
+### Description
+It is a social networks that will help you to keep in touch with your friends and sharing with them what's on your mind!
