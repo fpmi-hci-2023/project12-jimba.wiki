@@ -1,4 +1,1 @@
-### to be continued
-ссылка на презентацию проекта, в которой должно быть
-отражено распределение задач в команде, требования к приложению, схема базы
-данных, как была организовано работа с репозиторием и проектом и др
+### [super cool link to our presentation about this project that is not suspicious at all](https://docs.google.com/presentation/d/1SHaP2K2jIwJcSeNH1wA8Vm86oeebT3n1jCt1W8l70Wg/edit?usp=sharing)
